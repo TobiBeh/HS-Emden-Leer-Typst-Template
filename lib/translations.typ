@@ -58,9 +58,9 @@
     "at-university": "der Hochschule Emden/Leer",
     
     // Supervisors and company
-    "first-supervisor": "Erstprüfer",
-    "second-supervisor": "Zweitprüfer",
-    "third-supervisor": "Drittprüfer",
+    "first-supervisor": "Erstprüfer*in",
+    "second-supervisor": "Zweitprüfer*in",
+    "third-supervisor": "Drittprüfer*in",
     "company": "Unternehmen",
     "company-supervisor": "Betreuer im Unternehmen",
     
